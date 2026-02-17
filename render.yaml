@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: zakovati-elite-pro-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot_elite_pro.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.7
